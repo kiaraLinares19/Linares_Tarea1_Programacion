@@ -1,0 +1,125 @@
+﻿@{
+    ViewData["Title"] = "Registro de Jugadores";
+}
+@model Linares_Tarea1_Programacion.Models.Jugador
+
+<style>
+    body {
+        background-color: #f8f0f2; 
+        font-family: 'Arial', sans-serif;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: #fff; 
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+        color: #e0bbe4; 
+        margin-bottom: 30px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-control {
+        border-radius: 5px;
+        border: 1px solid #f2e1e7; 
+        padding: 10px 15px;
+        transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+        border-color: #e0bbe4; 
+        box-shadow: 0 0 0 0.2rem rgba(224, 187, 228, 0.25); 
+    }
+
+    .text-danger {
+        font-size: 0.875em;
+        margin-top: 5px;
+        display: block;
+        color: #c2185b; 
+    }
+
+    .btn-primary {
+        background-color: #957dad; 
+        border-color: #957dad;
+        padding: 12px 25px;
+        font-size: 1.1em;
+        font-weight: 600;
+        border-radius: 5px;
+        transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .btn-primary:hover {
+        background-color: #836e9c; 
+        border-color: #725e8b;
+    }
+
+    .alert-rosa {
+        background-color: #ffebee; 
+        color: #c2185b; 
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid #ef9a9a; 
+        text-align: center;
+        font-weight: 600;
+    }
+</style>
+
+<div class="container">
+    <div class="text-center">
+        <h1>FORMULARIO PARA NUEVOS JUGADORES LOL</h1>
+
+        <form asp-action="Index" asp-controller="Home" method="post">
+            <div class="form-group">
+                <label asp-for="Nombre">Nombre:</label>
+                <input asp-for="Nombre" type="text" class="form-control" placeholder="Ingrese su nombre de invocador" />
+                <span asp-validation-for="Nombre" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Edad">Edad:</label>
+                <input asp-for="Edad" type="number" class="form-control" placeholder="¿Cuántos años tienes?" />
+                <span asp-validation-for="Edad" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="FrecuenciaDeJuego">Frecuencia de juego:</label>
+                <select asp-for="FrecuenciaDeJuego" class="form-control">
+                    <option value="">--Seleccione con qué frecuencia juegas--</option>
+                    <option value="Diario">Diario</option>
+                    <option value="Semanal">Semanal</option>
+                    <option value="Mensual">Mensual</option>
+                </select>
+                <span asp-validation-for="FrecuenciaDeJuego" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="AnosDeJuego">Tiempo jugando (en años):</label>
+                <input asp-for="AnosDeJuego" type="number" class="form-control" placeholder="¿Cuántos años llevas jugando?" />
+                <span asp-validation-for="AnosDeJuego" class="text-danger"></span>
+            </div>
+
+            <br />
+            <button type="submit" class="btn btn-primary">REGISTRARME</button>
+        </form>
+
+        <hr class="my-4" />
+
+        @if (ViewBag.MensajeExito != null)
+        {
+            <div class="alert-rosa mt-4">
+                <h4>@ViewBag.MensajeExito</h4>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,192 @@
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\appsettings.Development.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\appsettings.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.staticwebassets.runtime.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.staticwebassets.endpoints.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.exe
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.deps.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.runtimeconfig.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.dll
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.pdb
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.AssemblyInfoInputs.cache
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.AssemblyInfo.cs
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.csproj.CoreCompileInputs.cache
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.MvcApplicationPartsAssemblyInfo.cache
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.RazorAssemblyInfo.cache
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.RazorAssemblyInfo.cs
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\scopedcss\bundle\Linares_Tarea1_Programacion.styles.css
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\scopedcss\projectbundle\Linares_Tarea1_Programacion.bundle.scp.css
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\o6e925nco9-61n19gt1b8.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\fv5ifeoqoh-xtxxf3hu2r.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ufwwg3j67e-bqjiyaj88i.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\xdvlf3iicx-c2jlpeoesf.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\raktg5gl9t-erw9l3u2r3.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\8i8d21jdat-aexeepp0ev.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\d1tgnf63qq-d7shbmvgxk.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\d78t8u20v8-ausgxo2sd3.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\9ie489dr5z-k8d9w2qqmf.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\e0rm1szovn-cosvhxvwiu.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\jdunm4rccz-ub07r2b239.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\dygu774yxx-fvhpjtyr6v.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\apo322092f-b7pk76d08c.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\olvl6npy1e-fsbi9cje9m.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\8l3gpkysk6-rzd6atqjts.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\pms547ygmm-ee0r1s7dh0.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\33p3cmjrgk-dxx9fxp4il.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\5fl11eapu3-jd9uben2k1.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\bvxjzdzbl2-khv3u5hwcm.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ldjxqvxfpx-r4e9w2rdcm.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ggdvfq43cj-lcd1t2u6c8.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\6j9iql1fcp-c2oey78nd0.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\vv6a33zf40-tdbxkamptv.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\har0j30prh-j5mq2jizvt.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\3l3fw23cj2-06098lyss8.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ad1eigkxar-nvvlpmu67g.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\kxwsh0311r-s35ty4nyc5.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\7iog0u9exm-pj5nd1wqec.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\435z8ac8li-46ein0sx1k.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\7l141f92vb-v0zj4ognzu.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\4mtb95iqif-37tfw0ft22.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\harh2o0ub8-hrwsygsryq.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\78bdmfywpf-pk9g2wxc8p.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\i1qnacnmmn-ft3s53vfgj.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\b4boqcuyh3-6cfz1n2cew.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\a5axg7gabh-6pdc2jztkx.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\qm51bc3t7u-493y06b0oq.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\epc1v2j6p0-iovd86k7lj.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\r98n5hod4q-vr1egmr9el.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\tn68p6jdnr-kbrnm935zg.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\opuc0w173j-jj8uyg4cgr.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\t2d2jbz6an-y7v9cxd14o.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\d96nfd99zx-notf2xhcfb.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\f93f9qm0hi-h1s4sie4z3.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\m3bifp8p0m-63fj8s7r0e.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\c8f8g1d1e4-0j3bgjxly4.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\de8ehf71dw-47otxtyo56.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\hh49qopv97-4v8eqarkd7.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\1pyh61o09c-356vix0kms.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\z8fo45ry2h-83jwlth58m.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\u5udt3ejx2-mrlpezrjn3.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\zm5yaa95rg-lzl9nlhx6b.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\udj4szx9rb-ag7o75518u.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\gq688s8gu1-x0q3zqp4vz.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\djbhfi5wm9-0i3buxo5is.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\54leyamg36-o1o13a6vjx.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\jqrj5d0ua1-ttgo8qnofa.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\cwqmecsq4x-2z0ns9nrw6.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\dnlivbcihq-muycvpuwrr.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\4ffrixbx5w-87fc7y1x7t.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\f6uvozw82f-mlv21k5csn.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\sk4ihtk2en-4wmc6oipcg.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\5agc98ndr2-4wmc6oipcg.gz
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.build.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.development.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.dll
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\refint\Linares_Tarea1_Programacion.dll
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.pdb
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.genruntimeconfig.cache
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\ref\Linares_Tarea1_Programacion.dll
+D:\PROGRAMACION I\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\0nc6xnq2ar-qc6vk81q20.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\appsettings.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.staticwebassets.runtime.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.staticwebassets.endpoints.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.exe
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.deps.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.runtimeconfig.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.dll
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\bin\Debug\net9.0\Linares_Tarea1_Programacion.pdb
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.AssemblyInfoInputs.cache
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.AssemblyInfo.cs
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.csproj.CoreCompileInputs.cache
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.RazorAssemblyInfo.cache
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.RazorAssemblyInfo.cs
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\scopedcss\bundle\Linares_Tarea1_Programacion.styles.css
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\scopedcss\projectbundle\Linares_Tarea1_Programacion.bundle.scp.css
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\0nc6xnq2ar-qc6vk81q20.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\o6e925nco9-61n19gt1b8.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\fv5ifeoqoh-xtxxf3hu2r.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ufwwg3j67e-bqjiyaj88i.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\xdvlf3iicx-c2jlpeoesf.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\raktg5gl9t-erw9l3u2r3.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\8i8d21jdat-aexeepp0ev.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\d1tgnf63qq-d7shbmvgxk.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\d78t8u20v8-ausgxo2sd3.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\9ie489dr5z-k8d9w2qqmf.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\e0rm1szovn-cosvhxvwiu.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\jdunm4rccz-ub07r2b239.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\dygu774yxx-fvhpjtyr6v.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\apo322092f-b7pk76d08c.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\olvl6npy1e-fsbi9cje9m.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\8l3gpkysk6-rzd6atqjts.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\pms547ygmm-ee0r1s7dh0.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\33p3cmjrgk-dxx9fxp4il.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\5fl11eapu3-jd9uben2k1.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\bvxjzdzbl2-khv3u5hwcm.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ldjxqvxfpx-r4e9w2rdcm.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ggdvfq43cj-lcd1t2u6c8.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\6j9iql1fcp-c2oey78nd0.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\vv6a33zf40-tdbxkamptv.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\har0j30prh-j5mq2jizvt.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\3l3fw23cj2-06098lyss8.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\ad1eigkxar-nvvlpmu67g.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\kxwsh0311r-s35ty4nyc5.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\7iog0u9exm-pj5nd1wqec.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\435z8ac8li-46ein0sx1k.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\7l141f92vb-v0zj4ognzu.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\4mtb95iqif-37tfw0ft22.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\harh2o0ub8-hrwsygsryq.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\78bdmfywpf-pk9g2wxc8p.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\i1qnacnmmn-ft3s53vfgj.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\b4boqcuyh3-6cfz1n2cew.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\a5axg7gabh-6pdc2jztkx.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\qm51bc3t7u-493y06b0oq.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\epc1v2j6p0-iovd86k7lj.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\r98n5hod4q-vr1egmr9el.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\tn68p6jdnr-kbrnm935zg.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\opuc0w173j-jj8uyg4cgr.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\t2d2jbz6an-y7v9cxd14o.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\d96nfd99zx-notf2xhcfb.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\f93f9qm0hi-h1s4sie4z3.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\m3bifp8p0m-63fj8s7r0e.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\c8f8g1d1e4-0j3bgjxly4.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\de8ehf71dw-47otxtyo56.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\hh49qopv97-4v8eqarkd7.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\1pyh61o09c-356vix0kms.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\z8fo45ry2h-83jwlth58m.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\u5udt3ejx2-mrlpezrjn3.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\zm5yaa95rg-lzl9nlhx6b.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\udj4szx9rb-ag7o75518u.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\gq688s8gu1-x0q3zqp4vz.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\djbhfi5wm9-0i3buxo5is.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\54leyamg36-o1o13a6vjx.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\jqrj5d0ua1-ttgo8qnofa.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\cwqmecsq4x-2z0ns9nrw6.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\dnlivbcihq-muycvpuwrr.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\4ffrixbx5w-87fc7y1x7t.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\f6uvozw82f-mlv21k5csn.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\sk4ihtk2en-4wmc6oipcg.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\compressed\5agc98ndr2-4wmc6oipcg.gz
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.dll
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\refint\Linares_Tarea1_Programacion.dll
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.pdb
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\Linares_Tarea1_Programacion.genruntimeconfig.cache
+C:\Users\kiara\Downloads\Linares_Tarea1_Programacion\Linares_Tarea1_Programacion\obj\Debug\net9.0\ref\Linares_Tarea1_Programacion.dll
